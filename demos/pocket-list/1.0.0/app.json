@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "com.aivoapps.pocketlist",
+  "version": "1.0.0",
+  "minRuntime": 1,
+  "name": "Pocket List",
+  "color": "#143d45",
+  "icon": "icon.png",
+  "entry": "index.html",
+  "capabilities": [],
+  "assets": [
+    {
+      "path": "index.html",
+      "sha256": "68185a98abfd3bdf6fe14fe4d6c67134cece83d6f84eecb6dc8cd97928a8527f"
+    },
+    {
+      "path": "list.css",
+      "sha256": "75a42d2d3d05d0c90c15be581ae884d0d7a4e1159528b0baa7bc8663f7fb8988"
+    },
+    {
+      "path": "list.js",
+      "sha256": "ce4c39fde13fc9ac0d46201a99504abcfacd12d8c3df062037d5b8f3cc484fc0"
+    },
+    {
+      "path": "icon.png",
+      "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+    }
+  ]
+}
