@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "id": "app.local.b1f2827d795648b8be55a2922b1a79e2",
+  "name": "Super APP",
+  "version": "1.0.0",
+  "color": "#143d45",
+  "minRuntime": 4,
+  "members": [
+    {
+      "schema": 1,
+      "id": "com.aivoapps.pocketlist",
+      "version": "1.0.0",
+      "name": "Pocket List",
+      "color": "#143d45",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "icon.png",
+          "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+        },
+        {
+          "path": "index.html",
+          "sha256": "68185a98abfd3bdf6fe14fe4d6c67134cece83d6f84eecb6dc8cd97928a8527f"
+        },
+        {
+          "path": "list.css",
+          "sha256": "75a42d2d3d05d0c90c15be581ae884d0d7a4e1159528b0baa7bc8663f7fb8988"
+        },
+        {
+          "path": "list.js",
+          "sha256": "ce4c39fde13fc9ac0d46201a99504abcfacd12d8c3df062037d5b8f3cc484fc0"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.counter",
+      "version": "1.0.0",
+      "name": "Counter",
+      "color": "#143d45",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "icon.png",
+          "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+        },
+        {
+          "path": "index.html",
+          "sha256": "0b2173f5d6493e3e736452eacd3176aa479514c60291651eff58bebf44283d3a"
+        },
+        {
+          "path": "list.css",
+          "sha256": "0b36019ff57791cc35795a7949437768b2e9b4c04cae9a6bcaa32fc173c74b80"
+        },
+        {
+          "path": "list.js",
+          "sha256": "36f05cb16f4e5b380d49558d90942ee8b713659a77193c089ccae285b2a30f73"
+        }
+      ]
+    }
+  ]
+}

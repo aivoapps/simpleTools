@@ -1,0 +1,10 @@
+body { margin: 0; font: 1.1rem system-ui, sans-serif; background: #f0f6f3; color: #143d45 }
+main { max-width: 32rem; margin: auto; padding: 2rem 6vw }
+.tag { font-size: .8rem; font-weight: bold; letter-spacing: .18em; color: #166958 }
+h1 { margin: .5rem 0; letter-spacing: -.04em }
+progress { accent-color: #16705e; width: 100%; height: .85rem; margin-bottom: 1rem }
+label { display: flex; align-items: center; gap: .8rem; padding: 1rem; background: white; border-radius: 1rem; margin: .6rem 0 }
+input { width: 1.4rem; height: 1.4rem; accent-color: #16705e }
+input:checked + span { color: #476962; text-decoration: line-through }
+button { margin-top: 1rem; padding: .8rem 1.3rem; border: 0; border-radius: 2rem; font: inherit; background: #143d45; color: white }
+#note { font-size: .9rem }
