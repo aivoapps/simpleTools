@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "org.example.languagedesk",
+  "version": "1.0.0",
+  "name": "Language Desk",
+  "color": "#ff5cf1",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "minRuntime": 1,
+  "capabilities": [],
+  "assets": [
+    {
+      "path": "aivo-locale.js",
+      "sha256": "de5b34c9c3426462225e4c418a9d5618e8fd3dacdd08bc43863081501431a40a"
+    },
+    {
+      "path": "desk.css",
+      "sha256": "9b00a8e3cc3948e69845102eb487cddf67ed46f3c0d488b8c480babc089de1b9"
+    },
+    {
+      "path": "desk.js",
+      "sha256": "bb472cb4a677ca8445ae2f9148eb0e369931909df3213a507fa6960d24266511"
+    },
+    {
+      "path": "icon.png",
+      "sha256": "0b3dca4a377c9e115697c15720a776503eeebfaf97cf2f4669952cb92b1447e4"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c54c62e06fa2eda8443c3aca49b0bf39fcac3aa5202fc87a34c295e0ebb4647e"
+    },
+    {
+      "path": "mobile.js",
+      "sha256": "7f9cbe09f2fc20f3034da211e24d97ecc3639218d0e17d90fca6cfc3277016a8"
+    }
+  ]
+}
