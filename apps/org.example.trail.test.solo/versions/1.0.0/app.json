@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "org.example.trail.test.solo",
+  "version": "1.0.0",
+  "name": "Trail Solo",
+  "color": "#14584d",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "minRuntime": 6,
+  "capabilities": [],
+  "assets": [
+    {
+      "path": "aivo-locale.js",
+      "sha256": "4989a532bb2081e538475929b67bfb04a0ed50472566fb8991e114ac541973de"
+    },
+    {
+      "path": "icon.png",
+      "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+    },
+    {
+      "path": "index.html",
+      "sha256": "92ee9a2b226e6dfd9386c49a4c70888a35fc74760e57739364fb9cf7b4a413ba"
+    },
+    {
+      "path": "mobile.js",
+      "sha256": "9e5dc6b556d4eb76b7e0d3c3189b8b57964b601c9e0f3ad9bac5a45a9085d625"
+    },
+    {
+      "path": "trail.css",
+      "sha256": "716b3c776313be836c749b5a3431e7fdb729542eea43e238858307300ae69c25"
+    },
+    {
+      "path": "trail.js",
+      "sha256": "d27c143d01fa8d3bfaabb994b32803125b3f4bfcef83ac3d99cb4d1d457dcd0c"
+    }
+  ],
+  "navigation": {
+    "defaultPlugin": "",
+    "copyright": "",
+    "languages": [
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {},
+        "tag": "en",
+        "name": "English",
+        "direction": "ltr"
+      },
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {},
+        "tag": "ar",
+        "name": "\u0627\u0644\u0639\u0631\u0628\u064A\u0629",
+        "direction": "rtl"
+      }
+    ],
+    "defaultLanguage": "en",
+    "selector": true
+  }
+}
