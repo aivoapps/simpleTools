@@ -1,0 +1,169 @@
+{
+  "schema": 2,
+  "id": "app.local.e7e6e7ece2184e05af3fde38e29825a2",
+  "name": "My application",
+  "version": "1.0.0",
+  "color": "#14584d",
+  "minRuntime": 6,
+  "navigation": {
+    "defaultPlugin": "org.example.trail.home",
+    "copyright": "",
+    "languages": [
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {
+          "org.example.trail.home": "",
+          "org.example.trail.kit": "",
+          "org.example.trail.log": ""
+        },
+        "tag": "en",
+        "name": "English",
+        "direction": "ltr"
+      },
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {
+          "org.example.trail.home": "",
+          "org.example.trail.kit": "",
+          "org.example.trail.log": ""
+        },
+        "tag": "ar",
+        "name": "\u0627\u0644\u0639\u0631\u0628\u064A\u0629",
+        "direction": "rtl"
+      }
+    ],
+    "defaultLanguage": "en",
+    "selector": true
+  },
+  "members": [
+    {
+      "schema": 1,
+      "id": "org.example.trail.home",
+      "version": "1.0.0",
+      "name": "Trail Guide",
+      "color": "#14584d",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "63e8ba4689c61f8ffb4509e0e80cdfcab46a3713a1a4ed555f36961286cbc9d5"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+        },
+        {
+          "path": "index.html",
+          "sha256": "dcc929d80cba41521a6452987f9e2fe899c90a704111dba3404dd809cd268e45"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "9e5dc6b556d4eb76b7e0d3c3189b8b57964b601c9e0f3ad9bac5a45a9085d625"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "464ec128223ab3ef27784904bf3a35e2a7ee4bb34941d47881e2f99ddfe0d1f3"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "716b3c776313be836c749b5a3431e7fdb729542eea43e238858307300ae69c25"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d27c143d01fa8d3bfaabb994b32803125b3f4bfcef83ac3d99cb4d1d457dcd0c"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.trail.kit",
+      "version": "1.0.0",
+      "name": "Trail Kit",
+      "color": "#14584d",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "7fbd59cd1ee395a48ac7ce24ed99aec9b4d70444b5d6035b6bb1f3f5dc6c8126"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+        },
+        {
+          "path": "index.html",
+          "sha256": "00bc17921be0743409dc2d25b18f2ca91dc1130a5a6bcfc644f3d15dd019ddc3"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "9e5dc6b556d4eb76b7e0d3c3189b8b57964b601c9e0f3ad9bac5a45a9085d625"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "464ec128223ab3ef27784904bf3a35e2a7ee4bb34941d47881e2f99ddfe0d1f3"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "716b3c776313be836c749b5a3431e7fdb729542eea43e238858307300ae69c25"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d27c143d01fa8d3bfaabb994b32803125b3f4bfcef83ac3d99cb4d1d457dcd0c"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.trail.log",
+      "version": "1.0.0",
+      "name": "Trail Log",
+      "color": "#14584d",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "edc69fc5394b8c11e18230d569d40430bb91b28658fdfe51e26b5d350f3cb097"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "118f24f2b386b238384dae2db322ece49586d38146fa3c9b586865338e1409a9"
+        },
+        {
+          "path": "index.html",
+          "sha256": "53ec966eb4fc0e27c6365e8c8580bda06ece1a276f32a9e662cc6536498a2ac8"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "9e5dc6b556d4eb76b7e0d3c3189b8b57964b601c9e0f3ad9bac5a45a9085d625"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "464ec128223ab3ef27784904bf3a35e2a7ee4bb34941d47881e2f99ddfe0d1f3"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "716b3c776313be836c749b5a3431e7fdb729542eea43e238858307300ae69c25"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d27c143d01fa8d3bfaabb994b32803125b3f4bfcef83ac3d99cb4d1d457dcd0c"
+        }
+      ]
+    }
+  ]
+}
