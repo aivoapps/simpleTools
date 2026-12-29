@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-aivo-locale="application">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trail Kit</title>
+<link rel="stylesheet" href="trail.css">
+<script defer src="mobile.js"></script>
+<script defer src="aivo-locale.js"></script>
+<script defer src="navigation.js"></script>
+<script defer src="trail.js"></script>
+</head>
+<body data-screen="kit">
+<main>
+<header><strong data-l10n="title">Trail</strong>
+<select data-aivo-language hidden aria-label="Language"></select></header>
+<h1 id="heading"></h1>
+<p id="hint"></p>
+<label for="note" data-l10n="note">Local note</label>
+<textarea id="note" rows="3"></textarea>
+<nav>
+<button data-page="kit" data-l10n="kit">Packing list</button>
+<button data-page="log" data-l10n="log">Walk log</button>
+<button data-page="home" data-l10n="home">Guide</button>
+</nav>
+<p role="status" id="status"></p>
+</main>
+</body></html>
