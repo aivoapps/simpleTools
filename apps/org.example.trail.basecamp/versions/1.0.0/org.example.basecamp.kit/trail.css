@@ -1,0 +1,14 @@
+body { margin:0; background:#f5f5eb; color:#133f39; font:1rem/1.5 system-ui,sans-serif }
+main { max-width:32rem; margin:auto; padding:clamp(1rem,5vw,3rem) }
+header { display:flex; justify-content:space-between; padding-block:1rem; border-bottom:1px solid #b3c7b6 }
+strong { letter-spacing:.06em }
+h1 { font-size:clamp(2rem,8vw,3.2rem); line-height:1.1; margin:2rem 0 1rem }
+p { margin-bottom:1.6rem }
+textarea,button,select { box-sizing:border-box; padding:.85rem; font:inherit; border-radius:.8rem; border:1px solid #78978b }
+textarea { width:100%; display:block; margin:.5rem 0 1.6rem; color:inherit }
+nav { display:grid; gap:.75rem }
+button { background:#14584d; color:white; font-weight:650; cursor:pointer }
+button[data-page=home] { background:transparent; color:inherit }
+:focus-visible { outline:3px solid #b56421; outline-offset:3px }
+
+body{background:#fff}main{padding:clamp(12px,4vw,30px)}h1{font-size:clamp(1.4rem,6vw,2rem);margin:.25rem 0}p{margin:.6rem 0 1rem}textarea{background:#f5f8f5;margin-bottom:1rem;resize:vertical}nav{gap:.5rem}button{padding:.65rem}button[data-page=home]{background:#14584d;color:white}button:nth-child(2){background:#e7efe6;color:#14584d;border:0}@media(max-height:420px){h1{font-size:1.17rem}main{padding:5px 10px}body{font-size:14px}p{margin:.25rem 0}textarea{padding:.4rem;height:3.6rem;margin:.2rem 0 .6rem}nav{grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}button{padding:.3rem}}
