@@ -1,0 +1,278 @@
+{
+  "schema": 2,
+  "id": "org.example.trail.basecamp",
+  "name": "Trail Basecamp",
+  "version": "1.0.1",
+  "color": "#153f39",
+  "minRuntime": 9,
+  "navigation": {
+    "composition": {
+      "version": 1,
+      "regions": [
+        {
+          "name": "plan",
+          "targets": [
+            "org.example.basecamp.kit",
+            "org.example.basecamp.home"
+          ],
+          "initial": "org.example.basecamp.kit",
+          "callers": [
+            "org.example.basecamp.kit",
+            "org.example.basecamp.home"
+          ]
+        },
+        {
+          "name": "journal",
+          "targets": [
+            "org.example.basecamp.log",
+            "org.example.basecamp.solo"
+          ],
+          "initial": "org.example.basecamp.log",
+          "callers": [
+            "org.example.basecamp.kit",
+            "org.example.basecamp.log",
+            "org.example.basecamp.solo"
+          ]
+        }
+      ]
+    },
+    "mode": "custom",
+    "defaultPlugin": "org.example.basecamp.shell",
+    "copyright": "",
+    "languages": [
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {
+          "appTitle": "Trail Basecamp"
+        },
+        "tag": "en",
+        "name": "English",
+        "direction": "ltr"
+      },
+      {
+        "language": "",
+        "menu": "",
+        "open": "",
+        "close": "",
+        "labels": {
+          "appTitle": "\u0645\u062E\u064A\u0645 \u0627\u0644\u0631\u062D\u0644\u0627\u062A"
+        },
+        "tag": "ar",
+        "name": "\u0627\u0644\u0639\u0631\u0628\u064A\u0629",
+        "direction": "rtl"
+      }
+    ],
+    "defaultLanguage": "en",
+    "selector": true
+  },
+  "members": [
+    {
+      "schema": 1,
+      "id": "org.example.basecamp.shell",
+      "version": "1.0.1",
+      "name": "Basecamp Shell",
+      "color": "#153f39",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "706abd30cb35c3b272f00564e148d90137e646ad283a567693100e4f7cfa23b0"
+        },
+        {
+          "path": "base.css",
+          "sha256": "057ae34903fb4abc8015fa57d9c74d85151a323a0b8385a99606d62e2a9e88ce"
+        },
+        {
+          "path": "base.js",
+          "sha256": "f7427cd214ebd490917e01c4b2a61fdd0335d85359c5302398b6cd752481cd22"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "2f62fc37119e9823b68b5ce21c1f6e62cd7dbe1f73b1275542d72a86b4c15f73"
+        },
+        {
+          "path": "index.html",
+          "sha256": "5258e67816844f6f7a0f2d61b753d27984963256d72d904fc21ef1ec317179dc"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "6fd8a310e91763500970cddb87d13c9e7693fea193d4bb8f02dcd9b396aebc56"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "01c14b84fbf60a8a04fb280de7ed7d21dedf888fd58031c4a2ca1c730d6ed59c"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.basecamp.kit",
+      "version": "1.0.0",
+      "name": "Trail Kit",
+      "color": "#153f39",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "382be4b5c437a62bce4d27fa4f7914aaca446f62d821a62957718e32dfcbf733"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "fb9a711e39516e50dcd7a5f2dd6e5a66c80516ce2b137406451e79f1c6dc5fec"
+        },
+        {
+          "path": "index.html",
+          "sha256": "f94419cf23ce8071776a6b099174ca3003761f9829fac8aebda05785f029b727"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "64abcb99b819cb26448c27007b632d9baef6a1e218c6c3a6dd9328e001eda1c1"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "746b51eae9eaeefb8e7a5f14b6ababba0098a624ead0d2c7dc689c491f940cd9"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "c312f7392711e45a4874809c2a8d1c05621b3caac94d9e8d7597c067635b15e9"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d4ac0824c29321cdbf1eae39d9c467c4e3e6509a5dd6db18ee187baad408efac"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.basecamp.home",
+      "version": "1.0.0",
+      "name": "Trail Guide",
+      "color": "#153f39",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "1cbe12c838e9078e5031ba299c85540d5c901186a9d335a78e592fd76ebeef8b"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "fb9a711e39516e50dcd7a5f2dd6e5a66c80516ce2b137406451e79f1c6dc5fec"
+        },
+        {
+          "path": "index.html",
+          "sha256": "e617100de61b4d1eaf404da409522cd4f5507abb6d1e47f6a8fe945d04c20d1d"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "64abcb99b819cb26448c27007b632d9baef6a1e218c6c3a6dd9328e001eda1c1"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "746b51eae9eaeefb8e7a5f14b6ababba0098a624ead0d2c7dc689c491f940cd9"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "c312f7392711e45a4874809c2a8d1c05621b3caac94d9e8d7597c067635b15e9"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d4ac0824c29321cdbf1eae39d9c467c4e3e6509a5dd6db18ee187baad408efac"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.basecamp.log",
+      "version": "1.0.0",
+      "name": "Trail Log",
+      "color": "#153f39",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "49331aa2951d56cf7786161e5bbd07fd6f7e0e21ebe7453ca3ffdd125a473739"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "fb9a711e39516e50dcd7a5f2dd6e5a66c80516ce2b137406451e79f1c6dc5fec"
+        },
+        {
+          "path": "index.html",
+          "sha256": "6fbe8f48c5042e789c499fd95718b3b13a13bd7525749eb1727fe3e7ce2757a0"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "64abcb99b819cb26448c27007b632d9baef6a1e218c6c3a6dd9328e001eda1c1"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "746b51eae9eaeefb8e7a5f14b6ababba0098a624ead0d2c7dc689c491f940cd9"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "c312f7392711e45a4874809c2a8d1c05621b3caac94d9e8d7597c067635b15e9"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d4ac0824c29321cdbf1eae39d9c467c4e3e6509a5dd6db18ee187baad408efac"
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "org.example.basecamp.solo",
+      "version": "1.0.0",
+      "name": "Field Notes",
+      "color": "#153f39",
+      "entry": "index.html",
+      "icon": "icon.png",
+      "minRuntime": 1,
+      "capabilities": [],
+      "assets": [
+        {
+          "path": "aivo-locale.js",
+          "sha256": "a746fb99d2fd7012e30ee32ab81dd3acede0c40326e25f59c41ceef8171a0008"
+        },
+        {
+          "path": "icon.png",
+          "sha256": "fb9a711e39516e50dcd7a5f2dd6e5a66c80516ce2b137406451e79f1c6dc5fec"
+        },
+        {
+          "path": "index.html",
+          "sha256": "b353d0991e0c1ca799f6da77f0f90b8c025a5eea16fcafae0529d98002a2829a"
+        },
+        {
+          "path": "mobile.js",
+          "sha256": "64abcb99b819cb26448c27007b632d9baef6a1e218c6c3a6dd9328e001eda1c1"
+        },
+        {
+          "path": "navigation.js",
+          "sha256": "746b51eae9eaeefb8e7a5f14b6ababba0098a624ead0d2c7dc689c491f940cd9"
+        },
+        {
+          "path": "trail.css",
+          "sha256": "c312f7392711e45a4874809c2a8d1c05621b3caac94d9e8d7597c067635b15e9"
+        },
+        {
+          "path": "trail.js",
+          "sha256": "d4ac0824c29321cdbf1eae39d9c467c4e3e6509a5dd6db18ee187baad408efac"
+        }
+      ]
+    }
+  ]
+}

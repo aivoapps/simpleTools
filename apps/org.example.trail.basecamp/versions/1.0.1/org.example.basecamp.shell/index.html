@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-aivo-locale="application">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trail Basecamp</title>
+<link rel="stylesheet" href="base.css">
+<script defer src="mobile.js"></script>
+<script defer src="navigation.js"></script>
+<script defer src="aivo-locale.js"></script>
+<script defer src="base.js"></script>
+</head>
+<body>
+<header>
+<button id="showNav" aria-controls="trailDrawer" aria-haspopup="dialog" aria-expanded="false">
+<svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5H22M2 12H22M2 19H22" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg>
+<span data-l10n="menu">Menu</span></button><div class="brand"><svg width="40" height="34" viewBox="0 0 40 34" fill="none" aria-hidden="true"><circle cx="30" cy="7" r="5" fill="#ffbd73"/><path d="M2 29L15 5L27 29H2M21 19L27 12L38 29H27M10 15L16 17L19 13" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>Basecamp</div>
+<label><span data-l10n="trip">Trip name</span><input maxlength="48" value="Blue Mountains" dir="auto"></label>
+<button id="back" data-l10n="back">Back</button></header>
+<dialog id="trailDrawer" data-aivo-overlay aria-labelledby="trailTitle">
+<div class="drawerTitle"><b id="trailTitle" data-l10n="navigation">Trail navigation</b>
+<button id="hideNav" autofocus data-l10n="close">Close</button></div>
+</dialog>
+<aside>
+<nav aria-labelledby="planTitle"><strong id="planTitle" data-l10n="plan">Plan</strong>
+<button data-open="kit" data-l10n="kit">Packing list</button>
+<button data-open="home" data-l10n="home">Guide</button></nav>
+<nav aria-labelledby="journalTitle"><strong id="journalTitle" data-l10n="journal">Journal</strong>
+<button data-open="log" data-l10n="log">Walk log</button>
+<button data-open="solo" data-l10n="solo">Field notes</button></nav>
+</aside>
+<main>
+<article><div><b data-l10n="plan">Plan</b><button data-back="plan" data-l10n="back">Back</button></div>
+<section data-aivo-region="plan" data-aivo-targets="org.example.basecamp.kit org.example.basecamp.home" data-aivo-initial="org.example.basecamp.kit" data-aivo-callers="org.example.basecamp.kit org.example.basecamp.home"></section></article>
+<article><div><b data-l10n="journal">Journal</b><button data-back="journal" data-l10n="back">Back</button></div>
+<section data-aivo-region="journal" data-aivo-targets="org.example.basecamp.log org.example.basecamp.solo" data-aivo-initial="org.example.basecamp.log" data-aivo-callers="org.example.basecamp.kit org.example.basecamp.log org.example.basecamp.solo"></section></article>
+</main>
+<output aria-live="polite"></output>
+</body></html>

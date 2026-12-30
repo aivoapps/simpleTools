@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid-template-columns:clamp(170px,18vw,244px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;font:16px/1.4 system-ui;color:#143c36;background:#e8eee9}
+header,.brand,label,article>div{display:flex;align-items:center;gap:12px}
+header{grid-column:1/-1;justify-content:space-between;background:#153f39;color:white;padding:15px 22px}
+.brand{font-weight:720;font-size:1.35rem;letter-spacing:-.04em}
+label{font-size:.85rem;color:#c7dfd2;min-width:0}
+button,input{font:inherit;border:0;border-radius:9px;padding:10px 14px;min-width:0}
+button{background:transparent;color:inherit;cursor:pointer;font-weight:600}
+button:hover{background:#76b49a33}
+:focus-visible{outline:3px solid #ef9944;outline-offset:-2px}
+input{background:#ffffff14;color:white;border:1px solid #ffffff35;width:clamp(125px,24vw,340px);font-size:1rem}
+#back{border:1px solid #ffffff55}
+aside{padding:24px 14px;background:#fbfcf7}
+nav{display:grid;gap:6px;margin-block-end:28px}
+nav strong,b{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+nav strong{padding:6px 14px;color:#56736a}
+nav button{text-align:start}
+[aria-pressed=true]{background:#d6eadc;color:#0b5546;box-shadow:inset 0 -2px #87b19b}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px}
+article{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;min-width:0;background:white;border:1px solid #c8d7cd;border-radius:13px;padding:0 6px 6px}
+article>div{padding:4px 10px;justify-content:space-between}
+article button{font-size:.85rem;color:#237161}
+output{grid-column:1/-1;background:#ffebc5;text-align:center}
+
+#showNav{display:none}
+aside{overflow:auto;min-height:0}
+#trailDrawer{box-sizing:border-box;border:0;padding:12px 16px;height:100%;max-height:100%;width:min(21rem,90%);max-width:100%;margin:0;margin-inline-end:auto;color:inherit;background:#fbfcf7;overflow:auto;overscroll-behavior:contain}
+#trailDrawer::backdrop{background:rgba(11,38,33,.64)}
+.drawerTitle{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d2ddd6;padding-block-end:10px}
+#hideNav{color:#14584d;border:1px solid #7fa194}
+#trailDrawer aside{padding:15px 0 0}
+#trailDrawer button{min-height:48px}
+@media(max-width:850px){
+  body{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
+  header{padding:6px 9px;gap:8px}
+  .brand{font-size:1rem;gap:4px}
+  .brand svg{width:25px}
+  label{flex:1}
+  label span{position:absolute;clip-path:inset(100%)}
+  input{width:100%;padding-inline:9px}
+  #showNav{display:flex;flex:none;align-items:center;gap:7px;background:#dcf1e5;color:#143c36;min-height:48px;padding:10px 12px}
+  #back{min-height:48px;padding-inline:10px}
+  main{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:7px;padding:7px;min-height:0}
+  article button{padding:8px;min-height:42px}
+  article>div{padding:0 6px}
+}
+@media(max-width:470px){.brand{display:none}}
+@media(max-width:340px){#showNav span{position:absolute;clip-path:inset(100%)}}
+@media(max-height:480px){main{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}}
