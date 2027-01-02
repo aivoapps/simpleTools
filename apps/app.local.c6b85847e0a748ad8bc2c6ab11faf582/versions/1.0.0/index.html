@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldglass CSV</title><link rel="stylesheet" href="style.css"><script defer src="transport.js"></script><script defer src="ui.js"></script></head>
+<body><header><strong><i></i> Fieldglass</strong><span>CSV ANALYSIS</span></header>
+<main><section><h1>Dataset overview</h1><div><button id="demo">Try sample</button> <button id="pick">Import CSV</button><input type="file" accept=".csv,text/csv" hidden id="file"></div></section>
+<details><summary>Paste CSV text</summary>
+<textarea id="csv" aria-label="CSV text with headers" placeholder="Product,Price&#10;Coffee,12" rows="5" spellcheck="false" autocomplete="off"></textarea>
+<button id="submit">Analyse text</button> <button id="clear">Clear text</button></details>
+<p role="status" id="status">Choose a CSV file, paste text or try the sample dataset.</p>
+<div id="drop"><svg width="72" height="72" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="3"><rect x="8" y="9" width="56" height="54" rx="9"/><path d="M8 24h56M23 24v39M34 53V42m10 11V32m10 21V38"/></svg><h2>Drop a CSV file here</h2>UTF-8 with a header row and comma-separated fields<br>Up to 100 columns and 60,000 characters within 64 KiB of JSON</div>
+<article hidden><div id="cards"></div><h2>Column statistics</h2><div class="scroll"><table><thead><tr><th>Column<th>Type<th>Distinct<th>Missing<th>Complete<th>Min<th>Mean<th>Median<th>Max</tr></thead><tbody></tbody></table></div>
+<p>Numeric summaries exclude blank cells. Distinct counts use trimmed text.</p></article>
+<footer>Processed locally &nbsp; / &nbsp; Files are never uploaded</footer></main></body></html>

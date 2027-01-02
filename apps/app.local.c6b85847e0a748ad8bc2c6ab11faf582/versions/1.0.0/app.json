@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "app.local.c6b85847e0a748ad8bc2c6ab11faf582",
+  "version": "1.0.0",
+  "name": "test4",
+  "color": "#143d45",
+  "entry": "index.html",
+  "icon": "aivo-app-fb9a711e39516e50dcd7a5f2dd6e5a66.png",
+  "minRuntime": 1,
+  "capabilities": [],
+  "assets": [
+    {
+      "path": "aivo-app-fb9a711e39516e50dcd7a5f2dd6e5a66.png",
+      "sha256": "2d0c0fd66f21e38822b59fe6d7b0fb50a658705e5d20969faa7c98de2d989a10"
+    },
+    {
+      "path": "aivo-plugin.png",
+      "sha256": "fb9a711e39516e50dcd7a5f2dd6e5a66c80516ce2b137406451e79f1c6dc5fec"
+    },
+    {
+      "path": "icon.png",
+      "sha256": "6fea952551a6bc3e45398809e5436ee0c3e3331f1a8f8e94fa4640fe50dd049e"
+    },
+    {
+      "path": "index.html",
+      "sha256": "409c7fa0591e61d1330227fc60534bc2c50393cdae4233f6966f94876874f386"
+    },
+    {
+      "path": "style.css",
+      "sha256": "0ba85c5fd417dbbd4211e347a630016deeba31cc3bf40b56404ea3cd13c10ed9"
+    },
+    {
+      "path": "transport.js",
+      "sha256": "b594fdb7a7017e9a17817513fbc8be4fa46f26ef6edcf6f3343d5fca984ed8f6"
+    },
+    {
+      "path": "ui.js",
+      "sha256": "d9748ee9d0bdee9c704bcf0e35addb7bab573bcb7e735bd9263a9e8a6628ae15"
+    }
+  ]
+}
